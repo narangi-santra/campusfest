@@ -1,0 +1,1107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CampusFest 2025 (Chennai) — Sponsorship Growth Strategy | Ayush Singh</title>
+  <style>
+    @page {
+      size: 1280px 720px;
+      margin: 0;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+
+    :root {
+      --bg-page: #ffffff;
+      --bg-surface: #f8fafc;
+      --bg-surface-alt: #f1f5f9;
+      --obsidian: #0f172a;
+      --navy: #1e3a5f;
+      --accent: #1d4ed8;
+      --accent-soft: #eff6ff;
+      --accent-border: #bfdbfe;
+      --green: #047857;
+      --green-soft: #ecfdf5;
+      --amber: #b45309;
+      --amber-soft: #fffbeb;
+      --red: #b91c1c;
+      --red-soft: #fef2f2;
+      --text: #0f172a;
+      --muted: #475569;
+      --subtle: #64748b;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+    }
+
+    html,
+    body {
+      margin: 0;
+      padding: 0;
+      background: #e2e8f0;
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--text);
+      font-variant-numeric: tabular-nums;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+      }
+      .slide {
+        margin: 0 !important;
+        box-shadow: none !important;
+      }
+    }
+
+    .slide {
+      width: 1280px;
+      height: 720px;
+      margin: 18px auto;
+      padding: 20px 34px 16px;
+      background: var(--bg-page);
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      page-break-after: always;
+      break-after: page;
+      box-shadow: 0 18px 45px rgba(15, 23, 42, 0.14);
+    }
+
+    .slide:last-child {
+      page-break-after: auto;
+      break-after: auto;
+    }
+
+    /* RISA Top Structural Accent Bar */
+    .slide::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 5px;
+      background: linear-gradient(90deg, var(--obsidian) 0%, var(--obsidian) 76%, var(--accent) 76%, var(--accent) 100%);
+    }
+
+    /* Dotted Architectural Corner Detail (RISA Motif) */
+    .risa-dots {
+      position: absolute;
+      top: 14px;
+      right: 34px;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      opacity: 0.45;
+      pointer-events: none;
+    }
+
+    /* Header */
+    .slide-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      padding-top: 6px;
+      padding-bottom: 10px;
+      border-bottom: 1px dashed var(--border-strong);
+      gap: 16px;
+      flex-shrink: 0;
+    }
+
+    .eyebrow {
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 3px;
+    }
+
+    .slide-title {
+      margin: 0;
+      font-size: 21.5px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--obsidian);
+      line-height: 1.15;
+    }
+
+    .header-meta-right {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .risa-wordmark {
+      background: var(--obsidian);
+      color: #ffffff;
+      padding: 5px 10px;
+      border-radius: 5px;
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      line-height: 1.25;
+      text-align: right;
+    }
+
+    .risa-wordmark span {
+      display: block;
+      font-size: 8.5px;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      color: #93c5fd;
+      text-transform: none;
+    }
+
+    .candidate-pill {
+      border: 1px solid var(--border-strong);
+      background: var(--bg-surface);
+      border-radius: 6px;
+      padding: 5px 10px;
+      font-size: 10.5px;
+      line-height: 1.25;
+      text-align: right;
+    }
+
+    .candidate-pill strong {
+      display: block;
+      font-size: 11px;
+      color: var(--obsidian);
+      letter-spacing: 0.02em;
+    }
+
+    .candidate-pill span {
+      color: var(--muted);
+      font-size: 9.5px;
+    }
+
+    /* Slide Body Canvas */
+    .slide-body {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      gap: 12px;
+      padding: 12px 0 8px;
+      min-height: 0;
+    }
+
+    /* Footer */
+    .slide-footer {
+      border-top: 1px solid var(--border);
+      padding-top: 6px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 9.5px;
+      color: var(--subtle);
+      flex-shrink: 0;
+    }
+
+    .slide-footer strong {
+      color: var(--navy);
+    }
+
+    /* Common Modular Surfaces */
+    .panel {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px 12px;
+    }
+
+    .panel-white {
+      background: #ffffff;
+      border: 1px solid var(--border-strong);
+      border-radius: 8px;
+      padding: 10px 12px;
+    }
+
+    .panel-dark {
+      background: var(--obsidian);
+      color: #f8fafc;
+      border: 1px solid var(--obsidian);
+      border-radius: 8px;
+      padding: 10px 12px;
+    }
+
+    .sec-kicker {
+      font-size: 9.5px;
+      font-weight: 800;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--navy);
+      margin-bottom: 5px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .panel-dark .sec-kicker {
+      color: #93c5fd;
+    }
+
+    /* Badges */
+    .badge {
+      display: inline-block;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+    .b-blue { background: var(--accent-soft); color: var(--accent); border: 1px solid var(--accent-border); }
+    .b-green { background: var(--green-soft); color: var(--green); border: 1px solid #a7f3d0; }
+    .b-amber { background: var(--amber-soft); color: var(--amber); border: 1px solid #fde68a; }
+    .b-red { background: var(--red-soft); color: var(--red); border: 1px solid #fecaca; }
+    .b-dark { background: var(--obsidian); color: #ffffff; }
+    .b-slate { background: var(--bg-surface-alt); color: var(--muted); border: 1px solid var(--border-strong); }
+
+    /* SLIDE 1 SPECIFIC */
+    .kpi-grid-4 {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .kpi-card {
+      border: 1px solid var(--border-strong);
+      background: var(--bg-surface);
+      border-radius: 8px;
+      padding: 9px 11px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .kpi-card.hero-dark {
+      background: var(--obsidian);
+      border-color: var(--obsidian);
+      color: #ffffff;
+    }
+
+    .kpi-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 9px;
+      font-weight: 800;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      color: var(--subtle);
+      margin-bottom: 3px;
+    }
+
+    .kpi-card.hero-dark .kpi-top {
+      color: #93c5fd;
+    }
+
+    .kpi-num {
+      font-size: 23px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+      color: var(--obsidian);
+    }
+
+    .kpi-card.hero-dark .kpi-num {
+      color: #ffffff;
+    }
+
+    .kpi-sub {
+      font-size: 10px;
+      line-height: 1.32;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    .kpi-card.hero-dark .kpi-sub {
+      color: #cbd5e1;
+    }
+
+    .s1-columns {
+      flex: 1;
+      display: grid;
+      grid-template-columns: 40% 1fr;
+      gap: 12px;
+      min-height: 0;
+    }
+
+    .s1-left {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      min-height: 0;
+    }
+
+    .bullet-list {
+      margin: 0;
+      padding-left: 15px;
+      font-size: 10.6px;
+      line-height: 1.38;
+      color: var(--text);
+    }
+
+    .bullet-list li {
+      margin-bottom: 5px;
+    }
+    .bullet-list li:last-child {
+      margin-bottom: 0;
+    }
+
+    .archetype-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 5px;
+      margin-top: 4px;
+    }
+
+    .arch-row {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--navy);
+      border-radius: 5px;
+      padding: 5px 8px;
+      font-size: 10px;
+      line-height: 1.3;
+    }
+
+    .arch-row strong {
+      color: var(--obsidian);
+    }
+
+    /* Tables */
+    table.corp-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 10.2px;
+      line-height: 1.28;
+    }
+
+    table.corp-table th {
+      background: var(--obsidian);
+      color: #ffffff;
+      text-align: left;
+      padding: 6px 8px;
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      border-bottom: 2px solid var(--accent);
+    }
+
+    table.corp-table td {
+      padding: 6px 8px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+      color: var(--text);
+    }
+
+    table.corp-table tbody tr:nth-child(even) td {
+      background: var(--bg-surface);
+    }
+
+    table.corp-table .num {
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    .s1-right {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 8px;
+      min-height: 0;
+    }
+
+    .formula-bar {
+      background: var(--obsidian);
+      color: #f8fafc;
+      border-radius: 6px;
+      padding: 7px 11px;
+      font-size: 10.2px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .formula-code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      color: #93c5fd;
+      font-weight: 700;
+      font-size: 10.3px;
+    }
+
+    .evidence-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+
+    .mini-box {
+      background: #ffffff;
+      border: 1px solid var(--border-strong);
+      border-radius: 6px;
+      padding: 8px 10px;
+      font-size: 9.9px;
+      line-height: 1.38;
+    }
+
+    .mini-box-title {
+      color: var(--obsidian);
+      font-weight: 800;
+      display: block;
+      margin-bottom: 3px;
+      font-size: 10.2px;
+    }
+
+    /* SLIDE 2 SPECIFIC */
+    .framework-strip {
+      background: var(--obsidian);
+      color: #ffffff;
+      border-radius: 7px;
+      padding: 8px 13px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 10.4px;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    .framework-strip .mono {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      color: #93c5fd;
+      font-weight: 700;
+    }
+
+    .s2-table td {
+      padding: 10px 9px !important;
+      font-size: 10.2px !important;
+      line-height: 1.36 !important;
+    }
+
+    .rank-cell {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .rank-num {
+      font-weight: 800;
+      font-size: 11px;
+      color: var(--obsidian);
+    }
+
+    .reject-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .reject-card {
+      background: var(--red-soft);
+      border: 1px solid #fecaca;
+      border-left: 4px solid var(--red);
+      border-radius: 7px;
+      padding: 9px 11px;
+    }
+
+    .reject-title {
+      font-size: 10.4px;
+      font-weight: 800;
+      color: var(--red);
+      margin-bottom: 3px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .reject-text {
+      font-size: 10px;
+      line-height: 1.36;
+      color: #450a0a;
+    }
+
+    /* SLIDE 3 SPECIFIC */
+    .s3-table td {
+      padding: 8.5px 8px !important;
+      font-size: 10px !important;
+      line-height: 1.34 !important;
+    }
+
+    .s3-bottom {
+      flex: 1;
+      display: grid;
+      grid-template-columns: 36% 1fr;
+      gap: 12px;
+      min-height: 0;
+    }
+
+    .runway-timeline {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-top: 6px;
+    }
+
+    .runway-step {
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(148, 163, 184, 0.25);
+      border-radius: 6px;
+      padding: 6px 8px;
+      font-size: 9.7px;
+      line-height: 1.3;
+    }
+
+    .runway-step strong {
+      color: #ffffff;
+    }
+
+    .arch-loop-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 8px;
+      margin-top: 6px;
+    }
+
+    .loop-card {
+      background: #ffffff;
+      border: 1px solid var(--border-strong);
+      border-top: 3px solid var(--navy);
+      border-radius: 6px;
+      padding: 7px 8px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .loop-card.ai-card {
+      border-top-color: var(--accent);
+      background: #f8faff;
+    }
+
+    .loop-step {
+      font-size: 8.8px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 2px;
+    }
+
+    .loop-title {
+      font-size: 10.5px;
+      font-weight: 800;
+      color: var(--obsidian);
+      margin-bottom: 3px;
+    }
+
+    .loop-desc {
+      font-size: 9.4px;
+      line-height: 1.3;
+      color: var(--muted);
+    }
+
+    .loop-foot {
+      margin-top: 5px;
+      padding-top: 4px;
+      border-top: 1px dashed var(--border-strong);
+      font-size: 8.9px;
+      font-weight: 700;
+      color: var(--navy);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- =========================================================
+       SLIDE 1: HOW HIGH CAN YOU AIM? (20% RUBRIC WEIGHT)
+       ========================================================= -->
+  <section class="slide" id="slide-1">
+    <div class="risa-dots" aria-hidden="true">
+      <span style="width:4px;height:4px;border-radius:50%;background:#0f172a;"></span>
+      <span style="width:4px;height:4px;border-radius:50%;background:#0f172a;"></span>
+      <span style="width:4px;height:4px;border-radius:50%;background:#1d4ed8;"></span>
+    </div>
+
+    <header class="slide-header">
+      <div>
+        <div class="eyebrow">Part 1 · Slide 01 / 03 · Ambition, Local Market Fit &amp; Quantitative Cash Funnel</div>
+        <h1 class="slide-title">How High Can We Aim? — ₹31.50L Base &amp; ₹52.00L Chennai Stretch</h1>
+      </div>
+      <div class="header-meta-right">
+        <div class="candidate-pill">
+          <strong>AYUSH SINGH · IIT MADRAS × RISA LABS</strong>
+          <span>Challenge B: Sponsorship Cash · Chennai · Cutoff Apr 12, 2025</span>
+        </div>
+        <div class="risa-wordmark">
+          RISA · GROWTH APM
+          <span>campusfest-production.up.railway.app</span>
+        </div>
+      </div>
+    </header>
+
+    <div class="slide-body">
+      <!-- Top 4 Zone & EV Strip -->
+      <div class="kpi-grid-4">
+        <div class="kpi-card">
+          <div class="kpi-top"><span>Zone 1 · Committed Floor</span><span class="badge b-green">On Track</span></div>
+          <div class="kpi-num">₹18.00L</div>
+          <div class="kpi-sub">90% realization of ₹20.00L already signed across 20 <code>cash</code> deals (₹13.25L banked + ₹6.75L unpaid; 4 in-kind = ₹2.40L → ₹0 cash).</div>
+        </div>
+        <div class="kpi-card hero-dark">
+          <div class="kpi-top"><span>Zone 2 · Realistic Base Case</span><span class="badge b-blue">Primary Target</span></div>
+          <div class="kpi-num">₹31.50L</div>
+          <div class="kpi-sub">+₹18.25L over current bank cash by clearing ₹6.75L invoices + closing 7/14 Tier 2 deals + converting Kabir's 18 unpitched qualified brands.</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-top"><span>Zone 3 · Stretch</span><span class="badge b-amber">30d+ Runway</span></div>
+          <div class="kpi-num">₹52.00L</div>
+          <div class="kpi-sub">Zone 2 Base + ₹12.00L from 2–3 Chennai SaaS Hackathon Titles (₹4L–₹5L each) + ₹8.50L via EV OEM test-ride anchors &amp; IITM Alumni intros.</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-top"><span>Time-Weighted Ceiling</span><span class="badge b-slate">Apr 3 → 9d Left</span></div>
+          <div class="kpi-num">₹26.13L <span style="font-size:12px;font-weight:600;color:#64748b;">(₹48.92L @ 28d)</span></div>
+          <div class="kpi-sub">EV<sub>cash</sub> ceiling decays inside 10 days as corporate PO cycles lock out new cold Title bets—auto-triggering Zone 3 → Zone 2 pivot alerts.</div>
+        </div>
+      </div>
+
+      <!-- Two-Column Analytical Breakdown -->
+      <div class="s1-columns">
+        <!-- Left: Why Chennai + Sponsor Selection Criteria -->
+        <div class="s1-left">
+          <div class="panel">
+            <div class="sec-kicker">
+              <span>1. Why Chennai? (City &amp; Category Proof)</span>
+              <span class="badge b-slate">Tier-1 EV + SaaS Hub</span>
+            </div>
+            <ul class="bullet-list">
+              <li><strong>High-Density Campus Cluster:</strong> IIT Madras, CEG (Anna Univ), SRM, VIT Chennai &amp; Loyola concentrate <strong>50,000+ STEM &amp; D2C student buyers</strong> with strong corporate hiring affinity.</li>
+              <li><strong>Direct Dataset Sector Fit:</strong> <em>Consumer products</em> (₹4.50L signed + ₹6.50L open) and <em>Mobility</em> (₹4.45L signed, top ₹1.11L avg ticket) lead historical cash—mirroring Tamil Nadu's EV/Auto corridor (TVS, Royal Enfield, Ather ecosystem).</li>
+              <li><strong>Fixing the ₹2.0L Ticket Ceiling:</strong> Historical deals cap at ₹2.0L with <strong>zero Tech/SaaS sponsors</strong>; OMR &amp; IITM Research Park B2B SaaS unlocks ₹4L–₹6L Hackathon &amp; Talent Title tracks.</li>
+            </ul>
+          </div>
+
+          <div class="panel" style="flex:1;display:flex;flex-direction:column;justify-content:space-between;">
+            <div class="sec-kicker">
+              <span>2. Sponsor Archetypes, Motivations &amp; Cash Criteria</span>
+              <span class="badge b-blue">Cash-Only Filter</span>
+            </div>
+            <div class="archetype-grid">
+              <div class="arch-row">
+                <strong>Chennai B2B SaaS / FinTech (₹4.0L–₹5.0L · 30d+ Runway):</strong> Driven by Campus Engineering Hiring &amp; API Hackathon Problem Statements. Require 50% advance wire on MOU.
+              </div>
+              <div class="arch-row">
+                <strong>TN EV &amp; Two-Wheeler OEMs (₹2.5L–₹3.5L):</strong> Driven by Gen-Z test-ride telemetry, college ambassador leads &amp; outdoor flagship branding. Fastest corporate promo budgets.
+              </div>
+              <div class="arch-row">
+                <strong>D2C Consumer / EdTech / Youth Media (₹0.75L–₹1.5L):</strong> Driven by warm alumni/creator ROI (<strong>89%–100%</strong> close rate). Strict filter: <strong>Zero <code>in_kind</code> barter</strong> &amp; AP UTR &lt;10 days.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Quantitative Cash Funnel & Deal Math -->
+        <div class="panel-white s1-right">
+          <div>
+            <div class="sec-kicker">
+              <span>3. End-to-End Quantitative Cash Funnel (Deduplicated Dataset → Targets)</span>
+              <span class="badge b-dark">Zero Leakage Snapshot Math</span>
+            </div>
+            <table class="corp-table">
+              <thead>
+                <tr>
+                  <th style="width:24%;">Funnel Stage</th>
+                  <th class="num" style="width:23%;">Historical Baseline (Apr 3)</th>
+                  <th class="num" style="width:26%;">Zone 2 Base (₹31.50L)</th>
+                  <th class="num" style="width:27%;">Zone 3 Stretch (₹52.00L · 30d+)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Prospects Researched</strong></td>
+                  <td class="num"><strong>180</strong> brands<br><span style="color:#64748b;font-size:9px;">6 campaigns (<code>SC01–SC06</code>)</span></td>
+                  <td class="num"><strong>180</strong> rebalanced<br><span style="color:#64748b;font-size:9px;">Reassign Kabir's 126 brands</span></td>
+                  <td class="num"><strong>215</strong> (+35 Chennai)<br><span style="color:#64748b;font-size:9px;">+20 SaaS · +15 EV OEMs</span></td>
+                </tr>
+                <tr>
+                  <td><strong>Qualified Conversations</strong></td>
+                  <td class="num"><strong>69</strong> replies · <strong>60</strong> qual.<br><span style="color:#64748b;font-size:9px;">33.3% qualification rate</span></td>
+                  <td class="num"><strong>78</strong> qual. / engaged<br><span style="color:#64748b;font-size:9px;">Unlock 18 unpitched qual.</span></td>
+                  <td class="num"><strong>92</strong> qual. leads<br><span style="color:#64748b;font-size:9px;">+14 CXO/VP Eng meetings</span></td>
+                </tr>
+                <tr>
+                  <td><strong>Active Cash Proposals</strong></td>
+                  <td class="num"><strong>58</strong> opps (<strong>32.2%</strong>)<br><span style="color:#64748b;font-size:9px;">14 in Neg/Prop (₹10.50L)</span></td>
+                  <td class="num"><strong>76</strong> opps (+18 new)<br><span style="color:#64748b;font-size:9px;">₹1.1L avg · 48h deck SLA</span></td>
+                  <td class="num"><strong>90</strong> opps (+14 Title/EV)<br><span style="color:#64748b;font-size:9px;">₹3.5L–₹5.0L flagship packs</span></td>
+                </tr>
+                <tr>
+                  <td><strong>Signed Cash Deals</strong></td>
+                  <td class="num"><strong>20</strong> cash = <strong>₹20.00L</strong><br><span style="color:#b91c1c;font-size:9px;">+4 in-kind (₹2.40L) = ₹0 cash</span></td>
+                  <td class="num"><strong>34–35</strong> cash = <strong>₹33.50L</strong><br><span style="color:#047857;font-size:9px;">Close 50% Tier 2 + 45% Tier 3</span></td>
+                  <td class="num"><strong>42–44</strong> cash = <strong>₹55.50L</strong><br><span style="color:#1d4ed8;font-size:9px;">+3 SaaS Title + 2 EV OEM</span></td>
+                </tr>
+                <tr style="background:#f0fdf4;">
+                  <td><strong>Bank Cash Collected</strong></td>
+                  <td class="num"><strong>₹13.25L</strong> banked<br><span style="color:#b45309;font-size:9px;">66.3% coll. · ₹6.75L unpaid</span></td>
+                  <td class="num"><strong style="color:#047857;font-size:11.5px;">₹31.50L banked</strong><br><span style="color:#047857;font-size:9px;">94% cash realization &lt;Apr 12</span></td>
+                  <td class="num"><strong style="color:#0f172a;font-size:11.5px;">₹52.00L banked</strong><br><span style="color:#1d4ed8;font-size:9px;">50% advance on Title MOUs</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="formula-bar">
+            <span style="white-space:nowrap;"><strong>Prioritization EV Formula:</strong></span>
+            <span class="formula-code" style="font-size:9.6px;white-space:nowrap;">EV_cash = Deal_INR × IsCash × P(Close | Stage, Channel) × P(Wire &lt; Apr 12)</span>
+          </div>
+
+          <div class="evidence-row">
+            <div class="mini-box">
+              <span class="mini-box-title">Channel Power Law Proof (Why Targets Hold):</span>
+              <strong>Warm/Inbound (<code>SC02</code>, <code>SC04</code>, <code>SC05</code>)</strong> generated <strong>100% of all 20 signed cash deals (₹20.00L)</strong> on just ₹35K spend (<strong>57x ROAS</strong>), while Cold Email/Revival (<code>SC01</code>/<code>SC06</code>) signed <strong>0 deals</strong>.
+            </div>
+            <div class="mini-box">
+              <span class="mini-box-title">Largest Internal Bottleneck Uncovered:</span>
+              Coordinator <strong>Kabir Shah holds 126/180 brands (70%)</strong> with <strong>0 closes</strong>—leaving <strong>18 qualified + 21 engaged</strong> cash prospects unpitched. Rebalancing unlocks <strong>+₹3.42L EV<sub>cash</sub></strong> immediately.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="slide-footer">
+      <div><strong>Ayush Singh</strong> · IIT Madras × RISA Labs Growth APM Assignment (Challenge B · Chennai)</div>
+      <div>Live Product &amp; AI Copilot: <strong>https://campusfest-production.up.railway.app</strong> · Slide 01 / 03</div>
+    </footer>
+  </section>
+
+  <!-- =========================================================
+       SLIDE 2: WHERE WILL YOU PLACE YOUR BETS? (20% RUBRIC WEIGHT)
+       ========================================================= -->
+  <section class="slide" id="slide-2">
+    <div class="risa-dots" aria-hidden="true">
+      <span style="width:4px;height:4px;border-radius:50%;background:#0f172a;"></span>
+      <span style="width:4px;height:4px;border-radius:50%;background:#0f172a;"></span>
+      <span style="width:4px;height:4px;border-radius:50%;background:#1d4ed8;"></span>
+    </div>
+
+    <header class="slide-header">
+      <div>
+        <div class="eyebrow">Part 1 · Slide 02 / 03 · Capital Allocation, Ranked Strategic Bets &amp; Deliberate Tradeoffs</div>
+        <h1 class="slide-title">Where Will We Place Our Bets? — 5 Ranked Plays &amp; Explicit Rejections</h1>
+      </div>
+      <div class="header-meta-right">
+        <div class="risa-wordmark">
+          PRIORITIZATION ENGINE
+          <span>Time-Adjusted Cash EV Yield</span>
+        </div>
+      </div>
+    </header>
+
+    <div class="slide-body">
+      <div class="framework-strip">
+        <div>
+          <strong>Scoring Framework:</strong>
+          <span class="mono">Bet_Score = [ΔCollectible Cash × P(Wire &lt; Apr 12)] / (Rep Hours + Cash Spend)</span>
+        </div>
+        <div>
+          <strong>New Allocation:</strong> ₹1.15L Total (<strong>₹40K</strong> Core Double-Downs #1–#3 · <strong>₹75K</strong> Chennai Stretch #4–#5) · Zero overlap in inventory
+        </div>
+      </div>
+
+      <!-- Ranked 5 Strategies Table -->
+      <table class="corp-table s2-table" style="border:1px solid var(--border-strong);border-radius:8px;overflow:hidden;">
+        <thead>
+          <tr>
+            <th style="width:14%;">Rank &amp; Bet</th>
+            <th style="width:27%;">Concept &amp; Why It Works</th>
+            <th class="num" style="width:13%;">Incr. Cash Yield</th>
+            <th style="width:15%;">Budget, Owner &amp; Window</th>
+            <th style="width:17%;">Validation Test &amp; KPIs</th>
+            <th style="width:14%;">Constraints &amp; Overlap</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              <div class="rank-cell">
+                <span class="rank-num">#1 · Tier-1 Wire Blitz</span>
+                <span class="badge b-green">Double Down</span>
+              </div>
+            </td>
+            <td>Collect <strong>₹6.75L unpaid cash</strong> across confirmed deals (<em>Mosaic Mobility ₹1.50L</em> &amp; <em>Bramble Living ₹1.05L</em> not yet invoiced; 4 deals invoiced) by offering priority main-stage LED slots for &lt;72h UTR settlement.</td>
+            <td class="num"><strong style="color:#047857;">+₹5.25L to ₹6.40L</strong><br><span style="color:#64748b;font-size:9px;">Fastest riskless cash</span></td>
+            <td><strong>₹2,000</strong><br>Festival Lead<br><strong>Days 1–4</strong> (Now)</td>
+            <td><strong>Test:</strong> Priority LED perk on top 6 unpaid invoices.<br><strong>KPI:</strong> Invoice→UTR &lt;72h; Signed banked ≥92%.</td>
+            <td>Risk: AP weekly batch cycles.<br>Zero conflict with new pipeline.</td>
+          </tr>
+          <tr>
+            <td>
+              <div class="rank-cell">
+                <span class="rank-num">#2 · Unblock Kabir Sprint</span>
+                <span class="badge b-green">Double Down</span>
+              </div>
+            </td>
+            <td>Fix CRM bottleneck: reassign Kabir's <strong>18 unpitched qualified brands</strong> + escalate <strong>14 Tier-2 open deals (₹10.50L in negotiating/proposal)</strong> to closers Riya, Nisha &amp; Meera using fixed ₹75K/₹1.25L 50%-upfront packs.</td>
+            <td class="num"><strong style="color:#047857;">+₹11.50L to ₹13.00L</strong><br><span style="color:#64748b;font-size:9px;">Core Base Zone bridge</span></td>
+            <td><strong>₹8,000</strong><br>Riya, Nisha, Meera<br><strong>Days 1–10</strong></td>
+            <td><strong>Test:</strong> 48h deck SLA on first 6 reassigned leads.<br><strong>KPI:</strong> Qual→Prop &lt;24h; Tier-2 Close ≥50%.</td>
+            <td>Constraint: Rep closing hours.<br>Direct bridge to ₹31.50L Base.</td>
+          </tr>
+          <tr>
+            <td>
+              <div class="rank-cell">
+                <span class="rank-num">#3 · Warm + Creator Pods</span>
+                <span class="badge b-green">Double Down</span>
+              </div>
+            </td>
+            <td><code>SC02</code> (₹6.40L / ₹11K) &amp; <code>SC05</code> (₹7.25L / ₹18K) convert <strong>89%–100% of opps</strong>. Double down via IITM/CEG Alumni Founder intros + Creator Reel-plus-Booth bundles for Chennai Consumer/F&amp;B brands.</td>
+            <td class="num"><strong style="color:#047857;">+₹5.50L to ₹7.00L</strong><br><span style="color:#64748b;font-size:9px;">~57x historical ROAS</span></td>
+            <td><strong>₹30,000</strong><br>Riya &amp; Nisha<br><strong>Wks 1–3 (≥10d left)</strong></td>
+            <td><strong>Test:</strong> 10 alumni intro sprint in 5 days.<br><strong>KPI:</strong> Intro→Prop ≥50%; Cash ROAS &gt;40x.</td>
+            <td>Depends on creator reel calendar.<br>Targets ₹0.75L–₹1.5L D2C stalls.</td>
+          </tr>
+          <tr>
+            <td>
+              <div class="rank-cell">
+                <span class="rank-num">#4 · Chennai SaaS Title (SC07)</span>
+                <span class="badge b-blue">Chennai Unlock</span>
+              </div>
+            </td>
+            <td>Break the ₹2.0L ceiling by pitching <strong>3 exclusive AI/Dev Hackathon Problem Statements + Campus Hiring Title tracks (₹4L–₹5L)</strong> to OMR &amp; IITM Research Park B2B SaaS firms (<em>Zoho, Freshworks, Chargebee</em>).</td>
+            <td class="num"><strong style="color:#1d4ed8;">+₹8.00L to ₹12.00L</strong><br><span style="color:#64748b;font-size:9px;">2–3 Title deals</span></td>
+            <td><strong>₹40,000</strong><br>Riya + Tech Leads<br><strong>Launch T-30d to T-15d</strong></td>
+            <td><strong>Test:</strong> Pitch 8 VP-Eng / Talent heads in 7d.<br><strong>KPI:</strong> ≥2 LOIs by T-21d; Avg Ticket ≥₹4.0L.</td>
+            <td><strong>14–21d enterprise PO lag</strong>.<br>Zero stall overlap with #3/#5.</td>
+          </tr>
+          <tr>
+            <td>
+              <div class="rank-cell">
+                <span class="rank-num">#5 · EV Mobility Arena (SC08)</span>
+                <span class="badge b-blue">Chennai Unlock</span>
+              </div>
+            </td>
+            <td>Expand Mobility's #1 historical ticket (₹1.11L avg) into a turnkey <strong>outdoor EV Test-Ride &amp; Telemetry Zone (₹2.5L–₹3.5L)</strong> pitched directly to Tamil Nadu EV OEMs (TVS, Royal Enfield, Ather ecosystem).</td>
+            <td class="num"><strong style="color:#1d4ed8;">+₹5.00L to ₹6.50L</strong><br><span style="color:#64748b;font-size:9px;">2 OEM anchors</span></td>
+            <td><strong>₹35,000</strong><br>Meera Iyer<br><strong>Launch T-25d to T-12d</strong></td>
+            <td><strong>Test:</strong> 6 TN OEM promo calls in 5 days.<br><strong>KPI:</strong> ≥2 campus site visits; 50% booking wire.</td>
+            <td>Needs campus ground permit.<br>Outdoor zone avoids booth crowding.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <!-- Bottom Rejections / Deliberate Tradeoffs -->
+      <div style="margin-top:auto;">
+        <div class="sec-kicker" style="margin-bottom:5px;color:#b91c1c;">
+          <span>What We Explicitly Deprioritize &amp; Reject (Deliberate Tradeoffs)</span>
+          <span class="badge b-red">Zero-Return Sinkholes Halted</span>
+        </div>
+        <div class="reject-grid">
+          <div class="reject-card">
+            <div class="reject-title"><span>1. Freeze Cold Email (SC01) &amp; Revival (SC06)</span><span>-100% Spend</span></div>
+            <div class="reject-text">Touched <strong>111 brands</strong> (62% of database) and spent <strong>₹20,000</strong> for <strong>0 confirmed deals</strong>. Redirecting all cold-blast coordinator hours straight into Bet #2 &amp; Bet #3.</div>
+          </div>
+          <div class="reject-card">
+            <div class="reject-title"><span>2. Reject In-Kind Barter Sponsorships</span><span>₹0 Bank Cash</span></div>
+            <div class="reject-text">Historical data holds <strong>4 confirmed <code>in_kind</code> deals worth ₹2.40L</strong> face value—delivering <strong>₹0 cash</strong> toward fest bills while burning prime booth space &amp; contract cycles.</div>
+          </div>
+          <div class="reject-card">
+            <div class="reject-title"><span>3. Reject Causal Attendee-Uplift Promises</span><span>Data Honesty</span></div>
+            <div class="reject-text"><em>Beardo</em>, <em>Mosaic</em> &amp; <em>Maple</em> activation logs link sponsorships to registration campaigns <strong>observationally with no control group</strong>. Pitch concrete booth footfall, never fake causal uplift.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="slide-footer">
+      <div><strong>Ayush Singh</strong> · Every strategic bet above is seeded live in <strong>Campaigns &amp; Priority Partners</strong></div>
+      <div>Live Product: <strong>https://campusfest-production.up.railway.app</strong> · Slide 02 / 03</div>
+    </footer>
+  </section>
+
+  <!-- =========================================================
+       SLIDE 3: HOW WILL YOU KNOW WHAT'S WORKING? (15% RUBRIC)
+       ========================================================= -->
+  <section class="slide" id="slide-3">
+    <div class="risa-dots" aria-hidden="true">
+      <span style="width:4px;height:4px;border-radius:50%;background:#0f172a;"></span>
+      <span style="width:4px;height:4px;border-radius:50%;background:#0f172a;"></span>
+      <span style="width:4px;height:4px;border-radius:50%;background:#1d4ed8;"></span>
+    </div>
+
+    <header class="slide-header">
+      <div>
+        <div class="eyebrow">Part 1 · Slide 03 / 03 · Experimentation, Leading Signals &amp; Live AI Decision Loop</div>
+        <h1 class="slide-title">How Will We Know What's Working? — Thresholds &amp; Live Growth Copilot</h1>
+      </div>
+      <div class="header-meta-right">
+        <div class="risa-wordmark">
+          ADAPTIVE CONTROL TOWER
+          <span>Decision Model → Flash Execution</span>
+        </div>
+      </div>
+    </header>
+
+    <div class="slide-body">
+      <!-- Top: Scale / Change / Stop Experimentation Matrix -->
+      <div>
+        <div class="sec-kicker" style="margin-bottom:4px;">
+          <span>1. Measurable Guardrails, Leading Indicators &amp; Scale / Change / Stop Thresholds</span>
+          <span class="badge b-blue">Time-Indexed Rules (Auto-Checked Daily)</span>
+        </div>
+        <table class="corp-table s3-table" style="border:1px solid var(--border-strong);border-radius:8px;overflow:hidden;">
+          <thead>
+            <tr>
+              <th style="width:12%;">Play</th>
+              <th style="width:17%;">Critical Variable &amp; Top Risk</th>
+              <th style="width:17%;">Early Signal (48h–5d)</th>
+              <th style="width:18%;background:#064e3b;">SCALE Rule</th>
+              <th style="width:18%;background:#78350f;">CHANGE Pivot</th>
+              <th style="width:18%;background:#7f1d1d;">STOP / Kill Trigger</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>#1 · Wire Blitz</strong></td>
+              <td>Sponsor AP batch cycle delays beyond cutoff</td>
+              <td>Finance POC confirms scheduled UTR date &lt;48h</td>
+              <td><strong>≥70%</strong> unpaid invoices scheduled &lt;48h → unlock Stage-LED bonus</td>
+              <td>Unpaid &gt;72h → split into <strong>2 tranches</strong> (UPI/card fast settle)</td>
+              <td>Unpaid by <strong>T-4d</strong> → release flagship slot to cash waitlist</td>
+            </tr>
+            <tr>
+              <td><strong>#2 · Kabir Handoff</strong></td>
+              <td>Slow coordinator turnaround or price resistance</td>
+              <td>Custom deck sent &lt;24h; reply received &lt;48h</td>
+              <td>Reassigned rep hits <strong>≥40% Prop→Neg</strong> → route extra engaged leads</td>
+              <td>Price pushback &gt;50% at T-10d → shift to <strong>₹50K Lite Cash</strong> tier</td>
+              <td>No reply in <strong>5d</strong> inside final 10d → mark dormant; focus closing</td>
+            </tr>
+            <tr>
+              <td><strong>#3 · Warm + Creator</strong></td>
+              <td>Alumni intro fatigue / creator calendar slip</td>
+              <td>Intro → discovery call booked inside 72h</td>
+              <td>Positive reply ≥<strong>75%</strong> → add +₹15K for second creator pod</td>
+              <td>Reply &lt;40% → swap generic deck for category-specific 1-pager</td>
+              <td>Freeze all new creator outreach at <strong>T-10d</strong> (wire risk)</td>
+            </tr>
+            <tr>
+              <td><strong>#4 · SaaS Title (SC07)</strong></td>
+              <td>14–21d enterprise legal/PO approval lag</td>
+              <td>VP-Eng / HR books hackathon scoping call &lt;5d</td>
+              <td><strong>≥2 LOIs by T-21d</strong> → unlock 3rd Hackathon Title slot</td>
+              <td>Legal redline &gt;5d → switch to pre-approved CSR/Alumni portal</td>
+              <td><strong>days_left ≤ 10 &amp; 0 LOIs</strong> → freeze cold Title; <strong>Pivot Zone 3→2</strong></td>
+            </tr>
+            <tr>
+              <td><strong>#5 · EV Arena (SC08)</strong></td>
+              <td>Estate safety clearance / monsoon weather risk</td>
+              <td>OEM promo lead books physical site inspection &lt;5d</td>
+              <td><strong>2 OEMs wire 50% advance</strong> by T-14d → add EV charge booth</td>
+              <td>Outdoor permit lag → pivot to <strong>static indoor EV pod (₹1.5L)</strong></td>
+              <td>0 site visits in 7d or <strong>days_left ≤ 10</strong> → shift ₹35K to Tier 2</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Bottom: Live Product + Two-Stage Gemini Decision Engine -->
+      <div class="s3-bottom">
+        <!-- Left Dark Panel: Runway-Triggered Pivot Proof -->
+        <div class="panel-dark" style="display:flex;flex-direction:column;justify-content:space-between;">
+          <div>
+            <div class="sec-kicker">
+              <span>2. Live Deadline Pivot Proof</span>
+              <span class="badge b-blue">Real App Telemetry</span>
+            </div>
+            <div class="runway-timeline">
+              <div class="runway-step">
+                <strong>At T-28 Days (Mar 15):</strong> Pipeline EV ceiling is <strong>₹48.92L</strong> + 28d new-bet runway open → Tracker recommends <strong>Zone 3 Stretch (₹52.00L)</strong> via <code>SC07</code>/<code>SC08</code>.
+              </div>
+              <div class="runway-step">
+                <strong>At T-9 Days (Apr 3):</strong> <code>new_bet_runway</code> drops to <strong>₹0</strong> (corporate POs cannot settle); ceiling = <strong>₹26.13L</strong> → Banner flags <em>Off Zone 3 by ₹25.87L</em> &amp; pivots team to <strong>Zone 2 (₹31.50L)</strong>.
+              </div>
+              <div class="runway-step" style="border-color:#10b981;background:rgba(16,185,129,0.12);">
+                <strong style="color:#6ee7b7;">Closing Override:</strong> Whenever manual bank receipts cross target INR, tracker immediately flips to <strong>Goal Achieved ✓</strong>.
+              </div>
+            </div>
+          </div>
+          <div style="font-size:9px;color:#94a3b8;margin-top:4px;">
+            Verified live across 180 concurrency reqs &amp; 6 point-in-time test dates.
+          </div>
+        </div>
+
+        <!-- Right Panel: 4-Stage Product & AI Operating System -->
+        <div class="panel" style="display:flex;flex-direction:column;justify-content:space-between;">
+          <div class="sec-kicker">
+            <span>3. Live Growth Center &amp; Two-Stage Gemini Copilot Workflow</span>
+            <span class="badge b-green">campusfest-production.up.railway.app</span>
+          </div>
+          <div class="arch-loop-grid">
+            <div class="loop-card">
+              <div>
+                <div class="loop-step">Step 01 · Measure</div>
+                <div class="loop-title">Clean Snapshot Engine</div>
+                <div class="loop-desc">Deduplicates 6 retry clones from Excel, separates <code>is_simulated</code> bank collections from sourced deals, and excludes <code>in_kind</code> cash EV.</div>
+              </div>
+              <div class="loop-foot">Zero future data leakage</div>
+            </div>
+            <div class="loop-card">
+              <div>
+                <div class="loop-step">Step 02 · Diagnose</div>
+                <div class="loop-title">Ambition Feasibility</div>
+                <div class="loop-desc">Computes per-deal EV<sub>cash</sub> tiers, exposes Kabir's 18 unpitched leads &amp; stalled <code>SC01/SC06</code> spend, and tracks days-left urgency.</div>
+              </div>
+              <div class="loop-foot">Deterministic SQLite math</div>
+            </div>
+            <div class="loop-card ai-card">
+              <div>
+                <div class="loop-step">Step 03 · Decide &amp; Chat</div>
+                <div class="loop-title">Decision → Flash AI</div>
+                <div class="loop-desc"><strong>Stage 1 (<code>3.1-flash-lite</code>):</strong> Cached Scale/Change/Stop planner.<br><strong>Stage 2 (<code>3.5-flash-lite</code>):</strong> 6 live tools + auto <code>429</code> failover + causal uncertainty refusal.</div>
+              </div>
+              <div class="loop-foot">Grounded in live SQLite WAL</div>
+            </div>
+            <div class="loop-card">
+              <div>
+                <div class="loop-step">Step 04 · Execute</div>
+                <div class="loop-title">Review &amp; Amend Loop</div>
+                <div class="loop-desc">Copilot proposals route to a non-overlapping tab to edit owners/dates, minimize, Save for Later, or 1-click <strong>Approve &amp; Execute</strong>.</div>
+              </div>
+              <div class="loop-foot">Instantly updates KPIs</div>
+            </div>
+          </div>
+          <div style="margin-top:6px;padding:6px 9px;background:#ffffff;border:1px solid var(--border-strong);border-radius:6px;font-size:9.5px;color:var(--muted);display:flex;justify-content:space-between;align-items:center;">
+            <span><strong>Adversarial Test Verified:</strong> Copilot correctly separates ₹20.00L cash vs ₹2.40L in-kind &amp; refuses to fabricate causal attendee uplift for <em>Beardo</em>.</span>
+            <span class="badge b-slate">Dark Mode · SQLite WAL</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="slide-footer">
+      <div><strong>Ayush Singh</strong> · Full AI &amp; Prompt Log documented in <strong>AI_DECLARATION.md</strong></div>
+      <div>Live Product: <strong>https://campusfest-production.up.railway.app</strong> · Slide 03 / 03</div>
+    </footer>
+  </section>
+
+</body>
+</html>

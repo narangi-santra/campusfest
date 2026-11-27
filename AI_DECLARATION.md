@@ -1,7 +1,9 @@
 # AI Collaboration & Prompt Engineering Declaration
 
-**Candidate Submission:** IIT Madras × RISA Labs — Growth APM Assignment (Challenge B: Sponsorship Growth — Chennai Edition)  
+**Candidate:** Ayush Singh — IIT Madras × RISA Labs Growth APM Assignment (Challenge B: Sponsorship Growth — Chennai Edition)  
 **Deliverable:** CampusFest 2025 (Chennai) Sponsorship Growth Center + Two-Stage Gemini Decision → Flash Copilot  
+**Live Hosted Product:** https://campusfest-production.up.railway.app  
+**Strategy Deck:** [Ayush_Singh_RISA_Growth_Strategy.pdf](./Ayush_Singh_RISA_Growth_Strategy.pdf)  
 
 ---
 
