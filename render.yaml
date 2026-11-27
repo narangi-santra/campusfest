@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: campusfest-sponsorship-growth-center
+    runtime: docker
+    healthCheckPath: /api/health
+    disk:
+      name: growth-data
+      mountPath: /data
+      sizeGB: 1
+    envVars:
+      - key: PRODUCTION
+        value: "1"
+      - key: GROWTH_DB_PATH
+        value: /data/growth_center.db
+      - key: GEMINI_API_KEY
+        sync: false

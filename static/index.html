@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CampusFest Chennai — Sponsorship Growth Center</title>
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("cf_theme") || "dark";
+        document.documentElement.dataset.theme = t === "light" ? "light" : "dark";
+      } catch (e) {
+        document.documentElement.dataset.theme = "dark";
+      }
+    })();
+  </script>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <!-- Top Bar -->
+  <header class="topbar">
+    <div class="topbar-left">
+      <div class="brand-mark">CF</div>
+      <div>
+        <div class="brand-title">CampusFest 2025 · Chennai</div>
+        <div class="brand-sub">Sponsorship Cash Growth Center</div>
+      </div>
+    </div>
+    <div class="topbar-right">
+      <div class="segmented-toggle" role="group" aria-label="Scope toggle">
+        <button id="scopeAllBtn" class="seg-btn active" type="button">All Team</button>
+        <button id="scopeMyBtn" class="seg-btn" type="button">My Deals</button>
+      </div>
+      <button id="switchCoordinatorBtn" class="pill-btn" type="button">
+        <span class="dot dot-blue"></span>
+        <span id="headerCoordinatorLabel">Festival Lead</span>
+      </button>
+      <button id="apiKeyPillBtn" class="pill-btn" type="button">
+        <span id="apiKeyDot" class="dot dot-amber"></span>
+        <span id="apiKeyLabel">Set Gemini Key</span>
+      </button>
+      <button id="themeToggleBtn" class="pill-btn" type="button" title="Switch between Dark and Light mode">
+        <span id="themeToggleLabel">☀ Light</span>
+      </button>
+      <button id="resetDemoBtn" class="ghost-btn" type="button" title="Restore clean snapshot from Sponsor Dataset.xlsx">
+        Reset Demo
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Two-Column Workspace -->
+  <main class="workspace">
+    <!-- Left Column: Core Growth Command Center -->
+    <section class="left-pane">
+      <!-- 1. Startup Hero: Target vs Achieved + Countdown Timer -->
+      <section class="card hero-card">
+        <div class="hero-main">
+          <div class="hero-numbers">
+            <div class="eyebrow" id="heroGreeting">WELCOME · CHENNAI SPONSORSHIP PIPELINE</div>
+            <div class="hero-metric-row">
+              <div>
+                <div class="hero-label">Bank Cash Collected</div>
+                <div class="hero-value" id="heroCollected">₹13.25L</div>
+              </div>
+              <div class="hero-divider">/</div>
+              <div>
+                <div class="hero-label">Active Target (<span id="heroZoneName">Zone 2 Base</span>)</div>
+                <div class="hero-target" id="heroTarget">₹31.50L</div>
+              </div>
+            </div>
+
+            <!-- Dual Progress Bar: Bank Collected + Signed Pending -->
+            <div class="progress-wrap">
+              <div class="progress-track">
+                <div class="progress-signed" id="progressSignedBar" style="width: 0%"></div>
+                <div class="progress-collected" id="progressCollectedBar" style="width: 0%"></div>
+              </div>
+              <div class="progress-legend">
+                <span><i class="legend-dot collected"></i> Bank Collected: <strong id="legendCollected">₹0</strong></span>
+                <span><i class="legend-dot signed"></i> Signed Uncollected: <strong id="legendPending">₹0</strong></span>
+                <span class="muted-note">Excluded In-Kind: <strong id="legendInKind">₹0</strong></span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Countdown Timer -->
+          <div class="countdown-box" id="countdownBox">
+            <div class="countdown-label">FESTIVAL COUNTDOWN</div>
+            <div class="countdown-days"><span id="daysLeftNumber">9</span> <span class="countdown-unit">Days Left</span></div>
+            <div class="countdown-sub">Cutoff: Apr 12, 2025</div>
+            <div class="snapshot-controls">
+              <label for="asOfDateInput">Snapshot:</label>
+              <input id="asOfDateInput" type="date" min="2025-01-15" max="2025-04-20" value="2025-04-03" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Quick Time-Travel Presets for Testing Deadline Pressure -->
+        <div class="preset-strip">
+          <span class="preset-title">Test Program Timeline:</span>
+          <button class="preset-chip" data-date="2025-02-20" type="button">Feb 20 (51d left)</button>
+          <button class="preset-chip" data-date="2025-03-15" type="button">Mar 15 (28d left)</button>
+          <button class="preset-chip active" data-date="2025-04-03" type="button">Apr 3 (9d left · Current)</button>
+          <button class="preset-chip" data-date="2025-04-05" type="button">Apr 5 (7d · Final Week)</button>
+          <button class="preset-chip" data-date="2025-04-09" type="button">Apr 9 (3d left)</button>
+        </div>
+      </section>
+
+      <!-- 2. Ambition Zone Feasibility Tracker -->
+      <section class="card ambition-card">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Ambition Zone Feasibility Tracker</h2>
+            <p class="section-sub">
+              Predicts how far off each zone is from your <strong id="ceilingAmount">₹26.13L</strong> realistic collectible ceiling given <strong id="ceilingDays">9</strong> days remaining.
+            </p>
+          </div>
+          <button id="customTargetBtn" class="ghost-btn" type="button">Custom Target</button>
+        </div>
+
+        <!-- Dynamic Pivot Alert Banner -->
+        <div id="pivotBanner" class="pivot-banner hidden">
+          <div class="pivot-banner-text" id="pivotBannerText"></div>
+          <button id="pivotActionBtn" class="btn-amber" type="button">Switch to Recommended Zone</button>
+        </div>
+
+        <div class="zone-grid" id="zoneGrid"></div>
+
+        <!-- Compact Live Decision Rules Strip -->
+        <div class="decision-rules-strip" id="decisionRulesStrip">
+          <div class="decision-rules-pills" id="decisionRulesPills"></div>
+          <button id="generateNextStepsBtn" class="btn-primary-sm" type="button">Generate Next-Steps Plan</button>
+        </div>
+      </section>
+
+      <!-- 3. Tabbed Execution Workspace -->
+      <section class="card workspace-card">
+        <div class="tab-bar">
+          <div class="tabs-left">
+            <button class="tab-btn active" data-tab="partners" type="button">
+              Priority Partners <span class="tab-count" id="tabPartnersCount">0</span>
+            </button>
+            <button class="tab-btn" data-tab="campaigns" type="button">
+              Campaigns &amp; Funnel
+            </button>
+            <button class="tab-btn" data-tab="tasks" type="button">
+              Tasks &amp; Handoffs <span class="tab-count" id="tabTasksCount">0</span>
+            </button>
+            <button class="tab-btn" data-tab="proposals" type="button">
+              Review &amp; Amend <span class="tab-count" id="tabProposalsCount">0</span>
+            </button>
+          </div>
+          <div class="tabs-right" id="tabContextualActions">
+            <button id="openNewPartnerBtn" class="btn-primary-sm" type="button">+ New Chennai Sponsor</button>
+          </div>
+        </div>
+
+        <!-- Tab 1: Priority Partners -->
+        <div id="tab-partners" class="tab-panel active">
+          <div class="filter-bar">
+            <div class="tier-chips" id="tierChips"></div>
+            <input id="partnerSearchInput" class="search-input" type="search" placeholder="Search brand, industry, owner..." />
+          </div>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Brand / Partner</th>
+                  <th>Owner &amp; Channel</th>
+                  <th>Stage / Payment</th>
+                  <th class="num-col">Deal ₹</th>
+                  <th class="num-col">EV Cash ₹</th>
+                  <th>Quick Action</th>
+                </tr>
+              </thead>
+              <tbody id="partnersTableBody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Tab 2: Campaigns & Funnel -->
+        <div id="tab-campaigns" class="tab-panel">
+          <div class="funnel-strip" id="funnelStrip"></div>
+          <div class="campaign-toolbar">
+            <span class="section-sub">Historical campaigns (`SC01`–`SC06`) + Chennai strategic tracks (`SC07`–`SC08`).</span>
+            <button id="openNewCampaignBtn" class="ghost-btn" type="button">+ Add Campaign</button>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Campaign</th>
+                  <th class="num-col">Touched → Qual</th>
+                  <th class="num-col">Opps → Conf Cash</th>
+                  <th class="num-col">Cash Collected</th>
+                  <th class="num-col">Budget / Spend</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody id="campaignsTableBody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Tab 3: Tasks & Handoffs -->
+        <div id="tab-tasks" class="tab-panel">
+          <form id="quickTaskForm" class="quick-task-form">
+            <input id="taskTitleInput" type="text" placeholder="Add action item (e.g. Call TVS Mobility CXO for ₹4L hackathon track)..." required />
+            <select id="taskOwnerSelect"></select>
+            <select id="taskPrioritySelect">
+              <option value="high">High</option>
+              <option value="medium" selected>Medium</option>
+              <option value="low">Low</option>
+            </select>
+            <input id="taskDueInput" type="date" value="2025-04-06" />
+            <button class="btn-primary-sm" type="submit">Add Task</button>
+          </form>
+          <div id="tasksList" class="tasks-list"></div>
+        </div>
+
+        <!-- Tab 4: Review & Amend Copilot Proposals (Non-Overlapping) -->
+        <div id="tab-proposals" class="tab-panel">
+          <div class="proposals-toolbar">
+            <span class="section-sub">Review, edit, minimize, or save Copilot-proposed tasks &amp; pivots before executing.</span>
+          </div>
+          <div id="proposalsManagerList" class="proposals-list"></div>
+        </div>
+      </section>
+    </section>
+
+    <!-- Right Column: Gemini Decision -> Flash Copilot -->
+    <aside class="right-pane">
+      <div class="card chat-card">
+        <div class="chat-header">
+          <div>
+            <div class="chat-title-row">
+              <span class="chat-title">Growth Copilot</span>
+              <select id="modelSelect" class="model-select" aria-label="Select responder model">
+                <option value="gemini-3.5-flash-lite">gemini-3.5-flash-lite (Fast)</option>
+                <option value="gemini-3.5-flash">gemini-3.5-flash</option>
+                <option value="gemini-3.1-flash-lite">gemini-3.1-flash-lite</option>
+                <option value="gemini-4-hydrogen">gemini-4-hydrogen</option>
+              </select>
+            </div>
+            <div class="chat-sub">Decision Model → Flash Responder · Auto-429 Failover</div>
+          </div>
+          <div class="chat-header-meta">
+            <span id="tokenBadge" class="token-badge" title="Total tokens used this session">0 tok</span>
+            <button id="clearChatBtn" class="ghost-btn-xs" type="button">Clear</button>
+          </div>
+        </div>
+
+        <div class="prompt-chips">
+          <button class="prompt-chip" data-prompt="Given our remaining days and active target, run the decision model and give our prioritized Scale/Change/Stop plan and next steps." type="button">Next steps for target?</button>
+          <button class="prompt-chip" data-prompt="Can we still hit Zone 3 or should we pivot? Give exact gap math." type="button">Zone 3 feasibility?</button>
+          <button class="prompt-chip" data-prompt="Rank our top fast-cash Tier 1 & Tier 2 deals to collect this week, and propose follow-up tasks." type="button">Fastest cash this week</button>
+          <button class="prompt-chip" data-prompt="How many extra attendees did Beardo's sponsorship generate?" type="button">Beardo attendee uplift?</button>
+        </div>
+
+        <!-- Compact Non-Overlapping Notice Linking to Left-Pane Review & Amend Tab -->
+        <button id="chatProposalNotice" class="chat-proposal-notice hidden" type="button"></button>
+
+        <div id="chatMessages" class="chat-messages">
+          <div class="msg msg-assistant">
+            <div class="msg-meta">Growth Copilot · Live Data Ready</div>
+            <div class="msg-body">
+              <p>I'm wired into your Chennai CampusFest database with a 2-stage <strong>Gemini Decision → Flash</strong> pipeline. Ask for next steps given your days left, Zone 1–3 cash feasibility, or brand diagnostics.</p>
+            </div>
+          </div>
+        </div>
+
+        <form id="chatForm" class="chat-composer">
+          <textarea id="chatInput" rows="2" placeholder="Ask Copilot about next steps, deals, or zone switches..."></textarea>
+          <button id="chatSendBtn" class="btn-primary" type="submit">Send</button>
+        </form>
+      </div>
+    </aside>
+  </main>
+
+  <!-- Coordinator Startup Login Modal -->
+  <div id="loginModal" class="modal-backdrop">
+    <div class="modal-card modal-lg">
+      <div class="modal-head">
+        <div>
+          <h2>CampusFest Chennai · Sponsorship Growth Center</h2>
+          <p class="section-sub">Choose your coordinator profile and target zone to start.</p>
+        </div>
+        <button id="loginThemeToggleBtn" class="ghost-btn-xs" type="button" title="Switch between Dark and Light mode">☀ Light</button>
+      </div>
+
+      <div class="modal-section">
+        <label class="field-label">1. Who is signing in?</label>
+        <div class="role-grid" id="loginRoleGrid"></div>
+      </div>
+
+      <div class="modal-section">
+        <label class="field-label">2. What cash target are you working toward?</label>
+        <div class="login-zone-grid" id="loginZoneGrid"></div>
+      </div>
+
+      <div class="modal-section">
+        <label class="field-label">3. Gemini API Key <span id="loginKeyStatusBadge" class="inline-badge">Checking...</span></label>
+        <div class="key-row">
+          <input id="loginApiKeyInput" type="password" placeholder="Optional: paste AIza... key (or skip to explore dashboard first)" autocomplete="off" />
+          <label class="checkbox-inline">
+            <input id="loginPersistKeyChk" type="checkbox" checked />
+            Save locally (.env)
+          </label>
+        </div>
+        <div class="helper-text">
+          Get a key from <a href="https://aistudio.google.com/apikey" target="_blank" rel="noreferrer">Google AI Studio</a>. Never shared; stored locally with <code>0600</code> permissions if checked.
+        </div>
+      </div>
+
+      <div class="modal-actions">
+        <button id="enterWorkspaceBtn" class="btn-primary" type="button">Enter Growth Center</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- API Key Settings Modal -->
+  <div id="apiKeyModal" class="modal-backdrop hidden">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3>Configure Gemini API Key</h3>
+        <button id="closeApiKeyModalBtn" class="ghost-btn-xs" type="button">Close</button>
+      </div>
+      <p class="section-sub">Uses Two-Stage Gemini Decision → Flash Responder with automatic 429 failover.</p>
+      <div class="modal-section">
+        <label class="field-label" for="settingsApiKeyInput">GEMINI_API_KEY</label>
+        <input id="settingsApiKeyInput" type="password" placeholder="AIza..." autocomplete="off" />
+        <label class="checkbox-inline" style="margin-top:8px;">
+          <input id="settingsPersistKeyChk" type="checkbox" checked />
+          Save to local <code>.env</code>
+        </label>
+      </div>
+      <div class="modal-actions">
+        <button id="saveApiKeyBtn" class="btn-primary" type="button">Save Key</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- New Partner / Deal Modal -->
+  <div id="newPartnerModal" class="modal-backdrop hidden">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3>Add Chennai Sponsor Opportunity</h3>
+        <button id="closeNewPartnerModalBtn" class="ghost-btn-xs" type="button">Close</button>
+      </div>
+      <form id="newPartnerForm" class="modal-form">
+        <label class="field-label">Brand Name
+          <input id="npBrandName" type="text" placeholder="e.g. Zoho Campus Connect or TVS EV" required />
+        </label>
+        <div class="form-row-2">
+          <label class="field-label">Industry
+            <select id="npIndustry">
+              <option>Technology / SaaS</option>
+              <option>Mobility</option>
+              <option>Consumer products</option>
+              <option>Food and beverage</option>
+              <option>Education</option>
+              <option>Media</option>
+              <option>FinTech</option>
+            </select>
+          </label>
+          <label class="field-label">Owner
+            <select id="npOwner"></select>
+          </label>
+        </div>
+        <div class="form-row-2">
+          <label class="field-label">Campaign Track
+            <select id="npCampaign"></select>
+          </label>
+          <label class="field-label">Stage
+            <select id="npStage">
+              <option value="prospecting">Prospecting</option>
+              <option value="proposal_sent" selected>Proposal Sent</option>
+              <option value="negotiating">Negotiating</option>
+              <option value="partner_confirmed">Partner Confirmed</option>
+            </select>
+          </label>
+        </div>
+        <div class="form-row-2">
+          <label class="field-label">Proposed Value (INR)
+            <input id="npValue" type="number" min="10000" step="5000" value="400000" required />
+          </label>
+          <label class="field-label">Support Type
+            <select id="npSupportType">
+              <option value="cash" selected>Cash</option>
+              <option value="in_kind">In-Kind (₹0 cash)</option>
+            </select>
+          </label>
+        </div>
+        <div class="modal-actions">
+          <button class="btn-primary" type="submit">Create Opportunity</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Brand Detail & Uncertainty Modal -->
+  <div id="brandDetailModal" class="modal-backdrop hidden">
+    <div class="modal-card modal-lg">
+      <div class="modal-head">
+        <div>
+          <h3 id="bdTitle">Brand Detail</h3>
+          <p class="section-sub" id="bdSubtitle"></p>
+        </div>
+        <button id="closeBrandDetailBtn" class="ghost-btn-xs" type="button">Close</button>
+      </div>
+      <div id="bdContent" class="bd-content"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
